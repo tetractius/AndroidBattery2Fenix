@@ -8,6 +8,16 @@ It also works the other way round: the watch shows your phone's **sound mode**
 and lets you **change it from your wrist** — normal ring, vibrate only, or
 silent — without taking the phone out of your pocket.
 
+<p align="center">
+  <img src="docs/screenshots/watch-main.png" height="340" alt="Watch main view: phone battery 75-80%, updated now, sound mode Normal ring">
+  &nbsp;
+  <img src="docs/screenshots/watch-sound-picker.png" height="340" alt="Sound picker on the watch: Normal ring, Vibrate only, Silent / Mute">
+  &nbsp;
+  <img src="docs/screenshots/android-app.png" height="340" alt="Battery2Fenix companion app on Android, forwarding the battery level to the watch">
+</p>
+<p align="center"><sub>Main view, sound mode picker and the Android companion app, captured in the
+Connect IQ simulator and an Android emulator with sample data.</sub></p>
+
 The project has two parts, and you need **both**:
 
 | Part | Path | What it is |
